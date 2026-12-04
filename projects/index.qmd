@@ -1,0 +1,16 @@
+---
+title: "Projects"
+description: "Code, papers and demos."
+toc: false
+listing:
+  contents: ["*.qmd", "!index.qmd"]
+  sort: "date desc"
+  type: grid
+  grid-columns: 3
+  fields: [image, title, description, categories]
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: false
+---

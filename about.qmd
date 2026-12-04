@@ -1,0 +1,16 @@
+---
+title: "About"
+toc: false
+---
+
+I work across AI engineering and AI safety: building systems with large language models, and studying how to evaluate them and make them behave as intended.
+
+This site collects three kinds of writing:
+
+- **[Blog](blog/index.qmd):** finished technical write-ups.
+- **[Notes](notes/index.qmd):** working notes on papers, experiments and open questions.
+- **[Projects](projects/index.qmd):** code, papers and demos.
+
+## Elsewhere
+
+- [GitHub](https://github.com/KrishnaTejaJ)

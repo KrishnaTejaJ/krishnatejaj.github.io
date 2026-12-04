@@ -1,0 +1,69 @@
+---
+title: "Krishna Teja Jillelamudi"
+toc: false
+page-layout: article
+title-block-banner: false
+listing:
+  - id: recent-blog
+    contents: "blog/*/index.qmd"
+    sort: "date desc"
+    type: default
+    max-items: 3
+    fields: [date, title, description, reading-time, categories]
+    categories: false
+  - id: recent-notes
+    contents: ["notes/*.qmd", "!notes/index.qmd"]
+    sort: "date desc"
+    type: table
+    max-items: 5
+    fields: [date, title, categories]
+    sort-ui: false
+    filter-ui: false
+  - id: featured-projects
+    contents: ["projects/*.qmd", "!projects/index.qmd"]
+    sort: "date desc"
+    type: grid
+    max-items: 3
+    grid-columns: 3
+    fields: [image, title, description, categories]
+---
+
+I work across **AI engineering** and **AI safety**.
+
+This site is where I keep research notes, longer technical posts and the projects behind them. Notes are rough and dated, like a lab notebook. Blog posts are finished write-ups.
+
+[About](about.qmd) · [GitHub](https://github.com/KrishnaTejaJ)
+
+::: {.home-section}
+## Latest posts
+[All posts →](blog/index.qmd)
+:::
+
+::: {#recent-blog}
+:::
+
+::: {.home-section}
+## Recent notes
+[All notes →](notes/index.qmd)
+:::
+
+::: {#recent-notes}
+:::
+
+::: {.home-section}
+## Projects
+[All projects →](projects/index.qmd)
+:::
+
+::: {#featured-projects}
+:::
+
+```{=html}
+<script>
+// Hide a home-page section until its listing has at least one item.
+document.querySelectorAll(".home-section").forEach(h => {
+  const l = h.nextElementSibling;
+  if (l && l.classList.contains("quarto-listing") && !l.querySelector(".list > *")) { h.hidden = true; l.hidden = true; }
+});
+</script>
+```

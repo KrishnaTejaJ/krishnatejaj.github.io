@@ -1,0 +1,61 @@
+/*-- scss:defaults --*/
+// Shared by the light and dark themes. Colours live in light.scss and dark.scss.
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+$headings-font-weight: 650;
+$border-radius: 6px;
+
+/*-- scss:rules --*/
+h1, h2, h3, .title { letter-spacing: -0.02em; }
+h1.title { font-size: clamp(2rem, 4vw, 2.6rem); line-height: 1.1; }
+h2 { margin-top: 2.2rem; border-bottom: 0; }
+
+// Plain navbar instead of the solid colour bar
+.navbar { border-bottom: 1px solid $border-color; box-shadow: none; }
+.navbar-title { font-weight: 650; letter-spacing: -0.01em; }
+
+// Links: underline on hover only
+a { text-decoration: none; }
+main a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+// Code
+pre, code { font-size: 0.86em; }
+div.sourceCode { border-radius: $border-radius; }
+
+// Category chips
+.quarto-category, .listing-category, .quarto-grid-item .listing-categories .listing-category {
+  border-radius: 999px;
+  font-size: 0.75rem;
+  text-transform: lowercase !important;
+  padding: 0.1rem 0.6rem;
+}
+
+// Blog cards
+.quarto-grid-item.card { border-radius: 10px; transition: transform 0.15s ease; }
+.quarto-grid-item.card:hover { transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) {
+  .quarto-grid-item.card { transition: none; }
+  .quarto-grid-item.card:hover { transform: none; }
+}
+
+// Notes table: reads like a lab notebook index
+.quarto-listing-table td { padding: 0.6rem 0.5rem; vertical-align: top; }
+.quarto-listing-table .listing-date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+// Home page section headings
+.home-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 2.5rem;
+}
+.home-section a { font-size: 0.9rem; }
+
+
+// Wide equations scroll on their own instead of widening the page on phones
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.quarto-post .metadata, .quarto-post .thumbnail { min-height: 0; }

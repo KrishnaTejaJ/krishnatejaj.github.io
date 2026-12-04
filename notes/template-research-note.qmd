@@ -1,0 +1,49 @@
+---
+title: "Template: research note"
+description: "Copy this file to start a note. Shows math, citations, margin notes and footnotes."
+date: 2026-12-04
+categories: [template, alignment]
+draft: true   # drafts show in `quarto preview` but are never published. Delete this line to publish.
+---
+
+This is a starter you can copy. To write a note, copy this file to `notes/YYYY-MM-topic.qmd`, edit the header above, delete the `draft` line and replace this text.
+
+## Citations
+
+Add the paper's BibTeX to `references.bib`, then cite it by key: [@langosco2022goal]. You can also cite in the sentence: @shah2022goal argue that correct specifications aren't enough. The reference list at the bottom fills itself in.
+
+## Math
+
+Inline math like $\pi_\theta(a \mid s)$, or a displayed equation:
+
+$$
+\mathbb{E}_{s \sim \mathcal{D}_\text{train}}\big[R(s, \pi(s))\big] \approx \max
+\quad\text{but}\quad
+\mathbb{E}_{s \sim \mathcal{D}_\text{test}}\big[R(s, \pi(s))\big] \ll \max
+$$
+
+## Margin notes and footnotes
+
+::: {.column-margin}
+A margin note sits beside the text on wide screens and drops inline on phones.
+:::
+
+Footnotes also appear in the margin.[^1]
+
+[^1]: Like this one.
+
+## Callouts for open questions
+
+::: {.callout-important}
+## Open question
+Can the proxy goal be detected from activations before deployment?
+:::
+
+## Running code
+
+Code blocks with braces, like `{python}`, run when you preview locally, and their output (plots, tables) is saved into the page. Each note can use a notebook instead: save it as `notes/my-note.ipynb` with a title cell, and it's published like any other note.
+
+## References
+
+::: {#refs}
+:::

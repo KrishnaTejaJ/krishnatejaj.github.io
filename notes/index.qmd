@@ -1,0 +1,19 @@
+---
+title: "Research notes"
+description: "Working notes on papers, experiments and open questions. Rough and dated, like a lab notebook."
+toc: false
+listing:
+  contents: ["*.qmd", "!index.qmd"]
+  sort: "date desc"
+  type: table
+  fields: [date, title, description, categories]
+  field-display-names:
+    description: "Summary"
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  feed: true
+  date-format: "YYYY-MM-DD"
+page-layout: full
+title-block-banner: false
+---

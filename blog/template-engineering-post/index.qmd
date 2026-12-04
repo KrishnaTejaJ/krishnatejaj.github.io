@@ -1,0 +1,96 @@
+---
+title: "Template: engineering post"
+description: "Copy this folder to start a technical post. Shows code tabs, annotated code, diagrams and callouts."
+date: 2026-12-04
+categories: [template, llm-infra]
+image: diagram.svg
+draft: true   # drafts show in `quarto preview` but are never published. Delete this line to publish.
+---
+
+This is a starter you can copy. To write a post, copy this whole folder to `blog/your-post-name/`, edit the header above, delete the `draft` line and replace this text.
+
+## Code with tabs
+
+Show the same thing in more than one language:
+
+::: {.panel-tabset}
+## Python
+
+```python
+from anthropic import Anthropic
+
+client = Anthropic()
+reply = client.messages.create(
+    model="claude-sonnet-5-5",
+    max_tokens=512,
+    messages=[{"role": "user", "content": "Summarise this log."}],
+)
+print(reply.content[0].text)
+```
+
+## TypeScript
+
+```typescript
+import Anthropic from "@anthropic-ai/sdk";
+
+const client = new Anthropic();
+const reply = await client.messages.create({
+  model: "claude-sonnet-5-5",
+  max_tokens: 512,
+  messages: [{ role: "user", content: "Summarise this log." }],
+});
+console.log(reply.content[0]);
+```
+:::
+
+## Annotated code
+
+Numbered comments become notes that appear when a reader hovers over the number:
+
+```python
+import time
+
+def with_retries(call, attempts=4, base=0.5):
+    for i in range(attempts):
+        try:
+            return call()
+        except TimeoutError:
+            if i == attempts - 1:
+                raise                       # <1>
+            time.sleep(base * 2 ** i)       # <2>
+```
+1. Give up after the last attempt and let the caller see the error.
+2. Exponential backoff: 0.5 s, 1 s, 2 s.
+
+## Diagrams
+
+Mermaid diagrams are written as text:
+
+```{mermaid}
+flowchart LR
+  A[User prompt] --> B[Input filter]
+  B --> C[Model]
+  C --> D[Output grader]
+  D -->|pass| E[Response]
+  D -->|fail| F[Refusal + log]
+```
+
+## Callouts and collapsible blocks
+
+::: {.callout-tip}
+## Tip
+Callouts come in `note`, `tip`, `warning`, `important` and `caution`.
+:::
+
+::: {.callout-note collapse="true"}
+## Full config (click to expand)
+```yaml
+retries: 4
+timeout_s: 30
+model: claude-sonnet-5-5
+```
+:::
+
+## Images
+
+Put images in this post's folder and link them by name: `![Caption](diagram.svg)`.

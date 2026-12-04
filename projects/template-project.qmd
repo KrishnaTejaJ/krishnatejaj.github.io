@@ -1,0 +1,20 @@
+---
+title: "Template: project"
+description: "Copy this file to add a project. The description shows on its card."
+date: 2026-12-04
+categories: [template]
+# image: my-project.png   # card image, saved next to this file
+draft: true   # drafts show in `quarto preview --profile drafts` but are never published. Delete this line to publish.
+---
+
+This is a starter you can copy. To add a project, copy this file to `projects/my-project.qmd`, edit the header above, delete the `draft` line and replace this text.
+
+A project page can be one paragraph and a link, or a full write-up.
+
+**Code:** [github.com/KrishnaTejaJ/your-repo](https://github.com/KrishnaTejaJ)
+
+## What it does
+
+## How it works
+
+## Results

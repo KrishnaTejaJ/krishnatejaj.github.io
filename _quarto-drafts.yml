@@ -1,0 +1,3 @@
+# Used only by `quarto preview --profile drafts`: shows draft posts locally.
+website:
+  draft-mode: visible
